@@ -518,7 +518,7 @@
     {
       "epgid": "CCTV6",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV6.png",
-      "name": "CCTV6,26.CCTV-6电影-1080P,6,CCTV_06电影,CCTV-6,CCTV64K,CCTV6-4K,CCTV6F,CCTV6H,CCTV6HD,CCTV-6_电影,CCTV-6电影,CCTV6电影,CCTV6-电影,CCTV-6-高清,CCTV-6高清,CCTV电影,CCTV电影.备用,CCTV-电影「高清」,中央6台,中央六台,中央六套,中央电影,中央电视台6,央视-6,港台,电影6台,CCTV-06咪咕,CCTV-6 电影 [1080p],CCTV-6HD,CCTV-06HD,cctv6hd,cctv6,CCTV-6 电影"
+      "name": "CCTV6,26.CCTV-6电影-1080P,6,CCTV_06电影,CCTV-6,CCTV64K,CCTV6-4K,CCTV6F,CCTV6H,CCTV6HD,CCTV-6_电影,CCTV-6电影,CCTV6电影,CCTV6-电影,CCTV6-电影高清,CCTV-6-高清,CCTV-6高清,CCTV电影,CCTV电影.备用,CCTV-电影「高清」,中央6台,中央六台,中央六套,中央电影,中央电视台6,央视-6,港台,电影6台,CCTV-06咪咕,CCTV-6 电影 [1080p],CCTV-6HD,CCTV-06HD,cctv6hd,cctv6,CCTV-6 电影"
     },
     {
       "epgid": "CCTV7",
@@ -573,7 +573,7 @@
     {
       "epgid": "CCTV16",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV16.png",
-      "name": "CCTV16,35.CCTV-16奥林匹克-1080P,CCTV-16,CCTV164K,CCTV-16 4K,CCTV16-4K,CCTV164K（SDR）,CCTV-164K奥林匹克,CCTV16.CN,CCTV16H,CCTV16HD,CCTV-16奥林匹克,CCTV-16_奥林匹克,CCTV_16奥林匹克,CCTV16奥林匹克,CCTV16-奥林匹克,CCTV16-奥林匹克,CCTV-16奥林匹克-4K,CCTV-16奥林匹克4K,CCTV16-奥林匹克4K,CCTV-16奥运4K,CCTV-16奥运,CCTV16超高清,CCTV-16高清,CCTV-16 高清,CCTVOHD,CCTV奥林匹克4K,中央16台,中央奥运,中央奥运4K,中央电视台16,央视-16,奥林匹克,奥林匹克16台,奥林匹克4K,奥运频道UHD,CCTV-16咪咕,CCTV-16奥林匹克 [1080p],CCTV-16HD,cctv16hd,cctv16,CCTV-16 奥林匹克"
+      "name": "CCTV16,35.CCTV-16奥林匹克-1080P,CCTV-16,CCTV164K,CCTV-16 4K,CCTV16-4K,CCTV-16-4K,CCTV164K（SDR）,CCTV-164K奥林匹克,CCTV16.CN,CCTV16H,CCTV16HD,CCTV-16奥林匹克,CCTV-16_奥林匹克,CCTV_16奥林匹克,CCTV16奥林匹克,CCTV16-奥林匹克,CCTV16-奥林匹克,CCTV-16奥林匹克-4K,CCTV-16奥林匹克4K,CCTV16-奥林匹克4K,CCTV-16奥运4K,CCTV-16奥运,CCTV16超高清,CCTV-16高清,CCTV-16 高清,CCTVOHD,CCTV奥林匹克4K,中央16台,中央奥运,中央奥运4K,中央电视台16,央视-16,奥林匹克,奥林匹克16台,奥林匹克4K,奥运频道UHD,CCTV-16咪咕,CCTV-16奥林匹克 [1080p],CCTV-16HD,cctv16hd,cctv16,CCTV-16 奥林匹克"
     },
     {
       "epgid": "CCTV17",
@@ -634,22 +634,22 @@
     {
       "epgid": "CETV1",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CETV1.png",
-      "name": "CETV1,CETV-1教育,CETV-1教育综合,CETV-1综合教育,CETV-1,CETV-01,CETV 1中国教育,中国教育1HD"
+      "name": "CETV1,CETV-1教育,CETV-1教育综合,CETV-1综合教育,CETV-1,CETV-01,CETV 1中国教育,中国教育1HD,CETV.1,"
     },
     {
       "epgid": "CETV2",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CETV2.png",
-      "name": "CETV2,CETV-2,CETV-2,CETV-02,CETV 2中国教育,中国教育2HD"
+      "name": "CETV2,CETV-2,CETV-2,CETV-02,CETV 2中国教育,中国教育2HD,CETV.2,"
     },
     {
       "epgid": "CETV3",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CETV3.png",
-      "name": "CETV3,CETV-3,CETV-3,CETV-03,CETV 3中国教育,中国教育3HD"
+      "name": "CETV3,CETV-3,CETV-3,CETV-03,CETV 3中国教育,中国教育3HD,CETV.3,"
     },
     {
       "epgid": "CETV4",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CETV4.png",
-      "name": "CETV4,CETV-4,CETV-4,CETV-04,CETV 4中国教育,中国教育4HD"
+      "name": "CETV4,CETV-4,CETV-4,CETV-04,CETV 4中国教育,中国教育4HD,CETV.4,"
     },
     {
       "epgid": "CETV早期教育",
@@ -659,36 +659,36 @@
     {
       "epgid": "CGTN",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN.png",
-      "name": "CGTN,73.CGTN-1080P,CCTV-NEWS,CGTN.CN,CGTN-NEWS,CGTN中国国际,CGTN国际,CGTN新闻,CGTN-新闻,CGTN-英語-HD,CGTN英语,CGTN-英语新闻,CGTN高清,CGTVIPV6,国际英语,环球电视,CGTN 中国国际,CGTN 高清,CGTN 英语,CGTN英语 [1080p]"
+      "name": "CGTN,73.CGTN-1080P,CCTV-NEWS,CGTN.CN,CGTN-NEWS,CGTN中国国际,CGTN国际,CGTN新闻,CGTN-新闻,CGTN-英語-HD,CGTN英语,CGTN-英语新闻,CGTN高清,CGTVIPV6,国际英语,环球电视,CGTN 中国国际,CGTN 高清,CGTN 英语,CGTN英语 [1080p],CGTN English"
     },
     
     {
       "epgid": "CGTN俄语",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN俄语.png",
-      "name": "CGTN俄语,76.CGTN俄语-1080P,CGTNPУССКИЙ,CGTNРУССКИЙ,CGTN-РУССКИЙ俄语,CGTN-俄罗斯语,CGTN-俄語-HD,CGTN-俄语,CGTN-俄语国际,国际俄语,环球电视俄语,CGTN俄语 [1080p],CCTV俄语"
+      "name": "CGTN俄语,76.CGTN俄语-1080P,CGTNPУССКИЙ,CGTNРУССКИЙ,CGTN РУССКИЙ,CGTN-РУССКИЙ俄语,CGTN-俄罗斯语,CGTN-俄語-HD,CGTN-俄语,CGTN-俄语国际,国际俄语,环球电视俄语,CGTN俄语 [1080p],CCTV俄语"
     },
     {
       "epgid": "CGTN法语",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN法语.png",
-      "name": "CGTN法语,77.CGTN法语-1080P,CGTNFRANÇAIS,CGTN-FRANCAIS法语,CGTN-法語-HD,CGTN法语,CGTN-法语,CGTN-法语国际,国际法语,环球电视法语,CGTN法语 [1080p],CGTN-法咪咕,CCTV法语"
+      "name": "CGTN法语,77.CGTN法语-1080P,CGTNFRANÇAIS,CGTN FRANÇAIS,CGTN-FRANCAIS法语,CGTN-法語-HD,CGTN法语,CGTN-法语,CGTN-法语国际,国际法语,环球电视法语,CGTN法语 [1080p],CGTN-法咪咕,CCTV法语"
     },
     {
       "epgid": "CGTN纪录",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN纪录.png",
-      "name": "CGTN记录,国际记录,CGTN英文纪录,CGTN英文纪录(高清),CGTN纪录(英),CGTNDOC,CGTN纪录,CGTN-DOC-HD,CGTN-DOCUMENTARY,CGTNDOCUMENTARY,CGTN-DOCUMENTARY纪实,CGTN-DOCUMENTARY高清,CGTN-纪实,CGTN纪录,CGTN-纪录,CGTN-纪录国际,CGTN-纪录国际版,环球电视纪录,CGTN外语纪录"
+      "name": "CGTN记录,国际记录,CGTN英文纪录,CGTN英文纪录(高清),CGTN纪录(英),CGTNDOC,CGTN纪录,CGTN-DOC-HD,CGTN-DOCUMENTARY,CGTNDOCUMENTARY,CGTN DOCUMENTARY,CGTN-DOCUMENTARY纪实,CGTN-DOCUMENTARY高清,CGTN-纪实,CGTN纪录,CGTN-纪录,CGTN-纪录国际,CGTN-纪录国际版,环球电视纪录,CGTN外语纪录"
     },
   
     
     {
       "epgid": "CGTN西语",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN西语.png",
-      "name": "CGTN西语,78.CGTN西班牙语-1080P,CGTNESPAÑOL,CGTN-ESPAÑOL西班牙语,CGTN西班牙,CGTN西班牙语,CGTN-西班牙语,CGTN-西班牙语国际,CGTN-西語-HD,国际西语,环球电视西语,CGTN-西咪咕,CCTV西班牙语"
+      "name": "CGTN西语,78.CGTN西班牙语-1080P,CGTNESPAÑOL,CGTN ESPAÑOL,CGTN-ESPAÑOL西班牙语,CGTN西班牙,CGTN西班牙语,CGTN-西班牙语,CGTN-西班牙语国际,CGTN-西語-HD,国际西语,环球电视西语,CGTN-西咪咕,CCTV西班牙语"
     },
     
     {
       "epgid": "CGTN阿语",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN阿语.png",
-      "name": "CGTN阿语,75.CGTN阿拉伯语-1080P,CGTN-العربية,CGTNالعربية,CGTN-العربية阿拉伯语,CGTN阿拉伯语,CGTN-阿拉伯语,CGTN-阿拉伯语国际,CGTN-阿語-HD,国际阿语,环球电视阿语,CGTN-阿咪咕,CCTV阿拉伯语"
+      "name": "CGTN阿语,75.CGTN阿拉伯语-1080P,CGTN-العربية,CGTNالعربية,CGTN العربية,CGTN-العربية阿拉伯语,CGTN阿拉伯语,CGTN-阿拉伯语,CGTN-阿拉伯语国际,CGTN-阿語-HD,国际阿语,环球电视阿语,CGTN-阿咪咕,CCTV阿拉伯语"
     },
     {
       "epgid": "CHAMPIONTV1",
@@ -2573,152 +2573,152 @@
     {
       "epgid": "IHOT爱世界",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱世界.png",
-      "name": "IHOT爱世界,"
+      "name": "IHOT爱世界,IHOT爱世界HD,iHOT爱世界HD,"
     },
     {
       "epgid": "IHOT爱体育",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱体育.png",
-      "name": "IHOT爱体育,"
+      "name": "IHOT爱体育,IHOT爱体育HD,iHOT爱体育HD,"
     },
     {
       "epgid": "IHOT爱动漫",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱动漫.png",
-      "name": "IHOT爱动漫,"
+      "name": "IHOT爱动漫,IHOT爱动漫HD,iHOT爱动漫HD,"
     },
     {
       "epgid": "IHOT爱历史",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱历史.png",
-      "name": "IHOT爱历史,"
+      "name": "IHOT爱历史,IHOT爱历史HD,iHOT爱历史HD,"
     },
     {
       "epgid": "IHOT爱喜剧",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱喜剧.png",
-      "name": "IHOT爱喜剧,"
+      "name": "IHOT爱喜剧,IHOT爱喜剧HD,iHOT爱喜剧HD,"
     },
     {
       "epgid": "IHOT爱奇谈",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱奇谈.png",
-      "name": "IHOT爱奇谈,"
+      "name": "IHOT爱奇谈,IHOT爱奇谈HD,iHOT爱奇谈HD,"
     },
     {
       "epgid": "IHOT爱娱乐",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱娱乐.png",
-      "name": "IHOT爱娱乐,"
+      "name": "IHOT爱娱乐,IHOT爱娱乐HD,iHOT爱娱乐HD,"
     },
     {
       "epgid": "IHOT爱家庭",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱家庭.png",
-      "name": "IHOT爱家庭,"
+      "name": "IHOT爱家庭,IHOT爱家庭HD,iHOT爱家庭HD,"
     },
     {
       "epgid": "IHOT爱幼教",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱幼教.png",
-      "name": "IHOT爱幼教,"
+      "name": "IHOT爱幼教,IHOT爱幼教HD,iHOT爱幼教HD,"
     },
     {
       "epgid": "IHOT爱怀旧",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱怀旧.png",
-      "name": "IHOT爱怀旧,"
+      "name": "IHOT爱怀旧,IHOT爱怀旧HD,iHOT爱怀旧HD,"
     },
     {
       "epgid": "IHOT爱悬疑",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱悬疑.png",
-      "name": "IHOT爱悬疑,"
+      "name": "IHOT爱悬疑,IHOT爱悬疑HD,iHOT爱悬疑HD,"
     },
     {
       "epgid": "IHOT爱探索",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱探索.png",
-      "name": "IHOT爱探索,"
+      "name": "IHOT爱探索,IHOT爱探索HD,iHOT爱探索HD,"
     },
     {
       "epgid": "IHOT爱旅行",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱旅行.png",
-      "name": "IHOT爱旅行,"
+      "name": "IHOT爱旅行,IHOT爱旅行HD,iHOT爱旅行HD,"
     },
     {
       "epgid": "IHOT爱时尚",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱时尚.png",
-      "name": "IHOT爱时尚,"
+      "name": "IHOT爱时尚,IHOT爱时尚HD,iHOT爱时尚HD,"
     },
     {
       "epgid": "IHOT爱极限",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱极限.png",
-      "name": "IHOT爱极限,"
+      "name": "IHOT爱极限,IHOT爱极限HD,iHOT爱极限HD,"
     },
     {
       "epgid": "IHOT爱江湖",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱江湖.png",
-      "name": "IHOT爱江湖,"
+      "name": "IHOT爱江湖,IHOT爱江湖HD,iHOT爱江湖HD,"
     },
     {
       "epgid": "IHOT爱浪漫",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱浪漫.png",
-      "name": "IHOT爱浪漫,"
+      "name": "IHOT爱浪漫,IHOT爱浪漫HD,iHOT爱浪漫HD,"
     },
     {
       "epgid": "IHOT爱猎奇",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱猎奇.png",
-      "name": "IHOT爱猎奇,"
+      "name": "IHOT爱猎奇,IHOT爱猎奇HD,iHOT爱猎奇HD,"
     },
     {
       "epgid": "IHOT爱玩具",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱玩具.png",
-      "name": "IHOT爱玩具,"
+      "name": "IHOT爱玩具,IHOT爱玩具HD,iHOT爱玩具HD,"
     },
     {
       "epgid": "IHOT爱电竞",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱电竞.png",
-      "name": "IHOT爱电竞,"
+      "name": "IHOT爱电竞,IHOT爱电竞HD,iHOT爱电竞HD"
     },
     {
       "epgid": "IHOT爱科学",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱科学.png",
-      "name": "IHOT爱科学,"
+      "name": "IHOT爱科学,IHOT爱科学HD,iHOT爱科学HD,"
     },
     {
       "epgid": "IHOT爱科幻",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱科幻.png",
-      "name": "IHOT爱科幻,"
+      "name": "IHOT爱科幻,IHOT爱科幻HD,iHOT爱科幻HD,"
     },
     {
       "epgid": "IHOT爱经典",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱经典.png",
-      "name": "IHOT爱经典,"
+      "name": "IHOT爱经典,IHOT爱经典HD,iHOT爱经典HD,"
     },
     {
       "epgid": "IHOT爱美食",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱美食.png",
-      "name": "IHOT爱美食,"
+      "name": "IHOT爱美食,IHOT爱美食HD,iHOT爱美食HD,"
     },
     {
       "epgid": "IHOT爱解密",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱解密.png",
-      "name": "IHOT爱解密,"
+      "name": "IHOT爱解密,IHOT爱解密HD,iHOT爱解密HD,"
     },
     {
       "epgid": "IHOT爱谍战",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱谍战.png",
-      "name": "IHOT爱谍战,"
+      "name": "IHOT爱谍战,IHOT爱谍战HD,iHOT爱谍战HD,"
     },
     {
       "epgid": "IHOT爱赛车",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱赛车.png",
-      "name": "IHOT爱赛车,"
+      "name": "IHOT爱赛车,IHOT爱赛车HD,iHOT爱赛车HD,"
     },
     {
       "epgid": "IHOT爱都市",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱都市.png",
-      "name": "IHOT爱都市,"
+      "name": "IHOT爱都市,IHOT爱都市HD,iHOT爱都市HD,"
     },
     {
       "epgid": "IHOT爱院线",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱院线.png",
-      "name": "IHOT爱院线,"
+      "name": "IHOT爱院线,IHOT爱院线HD,iHOT爱院线HD,"
     },
     {
       "epgid": "IHOT爱青春",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IHOT爱青春.png",
-      "name": "IHOT爱青春,"
+      "name": "IHOT爱青春,IHOT爱青春HD,iHOT爱青春HD,"
     },
     {
       "epgid": "IMODETV时尚",
@@ -2828,32 +2828,32 @@
     {
       "epgid": "IPTV淘BABY",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IPTV淘BABY.png",
-      "name": "IPTV淘BABY,"
+      "name": "IPTV淘BABY,淘BABY,"
     },
     {
       "epgid": "IPTV淘剧场",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IPTV淘剧场.png",
-      "name": "IPTV淘剧场,"
+      "name": "IPTV淘剧场,淘剧场,"
     },
     {
       "epgid": "IPTV淘娱乐",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IPTV淘娱乐.png",
-      "name": "IPTV淘娱乐,"
+      "name": "IPTV淘娱乐,淘娱乐,"
     },
     {
       "epgid": "IPTV淘电影",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IPTV淘电影.png",
-      "name": "IPTV淘电影,"
+      "name": "IPTV淘电影,淘电影"
     },
     {
       "epgid": "IPTV淘精彩",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IPTV淘精彩.png",
-      "name": "IPTV淘精彩,"
+      "name": "IPTV淘精彩,淘精彩,"
     },
     {
       "epgid": "IPTV热播剧场",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IPTV热播剧场.png",
-      "name": "IPTV热播剧场,"
+      "name": "IPTV热播剧场,热播剧场,"
     },
     {
       "epgid": "IPTV电影",
@@ -6948,12 +6948,12 @@
     {
       "epgid": "北京卫视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/北京卫视.png",
-      "name": "北京卫视,38.北京卫视-1080P,BTV北京卫视,🇨🇳北京卫视,北京卫视16M1,北京卫视4K,北京卫视F,北京卫视HD,北京卫视MAX16M,北京卫视汉化,北京电视台,长兴旅店北京卫视"
+      "name": "北京卫视,38.北京卫视-1080P,BTV北京卫视,🇨🇳北京卫视,北京卫视16M1,北京卫视,北京卫视F,北京卫视HD,北京卫视MAX16M,北京卫视汉化,北京电视台,长兴旅店北京卫视"
     },
     {
       "epgid": "北京卫视4K",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/北京卫视4K.png",
-      "name": "北京卫视4K,"
+      "name": "北京卫视4K,北京卫视4K超清"
     },
     {
       "epgid": "北京卫视NAME版",
@@ -7644,7 +7644,7 @@
     {
       "epgid": "卫生健康",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/卫生健康.png",
-      "name": "卫生健康,"
+      "name": "卫生健康,CCTV卫生健康,CCTV-卫生健康,"
     },
     {
       "epgid": "卫视中文",
@@ -8820,6 +8820,11 @@
       "epgid": "外汇理财",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/外汇理财.png",
       "name": "外汇理财,"
+    },
+    {
+      "epgid": "多彩文体4K",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/多彩文体4K.png",
+      "name": "多彩文体4K,"
     },
     {
       "epgid": "大丰公共",
@@ -11204,7 +11209,7 @@
     {
       "epgid": "梨园",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/梨园.png",
-      "name": "梨园,河南梨园频道"
+      "name": "梨园,河南梨园频道,河南梨园"
     },
     {
       "epgid": "梨树新闻",
