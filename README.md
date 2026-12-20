@@ -43,14 +43,21 @@ github备份（更新可能不及时）
 ``
 ``
 # 配置文件在configuration文件夹内不存在的情况下会自动复制到app的configuration文件夹下，已存在就不会复制及覆盖，首次安装也就是无任何缓存数据的情况下才会读取配置文件，提示部分只读取一次，只读取一次，只读取一次！！！
+
+## 更新Configuration不用卸载，清除数据+缓存后，覆盖保存，然后打开软件即可
+
 [Configuration.json](https://wget.la/https://raw.githubusercontent.com/99popo/tv-live/main/ku9/Configuration.json)
 ``最近更新为2026.11.3``
 
 [Configuration2.json](https://wget.la/https://raw.githubusercontent.com/99popo/tv-live/main/ku9/Configuration2.json)
 ``最近更新为2026.11.3``
 
-``Configuration2.json是2.1.8之后的版本，内容多``
-``
+[Configuration3.json](https://wget.la/https://raw.githubusercontent.com/99popo/tv-live/main/ku9/Configuration3.json)
+``最近更新为2026.12.20``
+
+``Configuration2.json是2.1.X之后的版本，内容↑``
+
+``Configuration2.json是2.2.1.8的版本，内容↑``
 ``
 ``
 ``
@@ -83,14 +90,12 @@ github备份（更新可能不及时）
 -【https://github.com/SmallTown1968/SmallTown/tree/main/ku9py】
 
 - 电视家 ku9源  https://seep.eu.org/https://raw.githubusercontent.com/bang359/dsj/main/ku9.txt
-- 因为 JS=https://gongdian.top/tv/ku9/web.js 文件丢失，所以大部分不能用，等待修正。
+- web.js 文件更新 JS=https://ihihbjiq.github.io/ku9/js/webview.js，但是有部分还是不好用
 
 
 - 代理前缀
 - https://gh-proxy.com/
-- https://wget.la/
-- https://gh.xxooo.cf/
-- https://gh.927223.xyz/
+
 
 
 
